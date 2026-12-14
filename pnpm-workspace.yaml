@@ -4,6 +4,6 @@ allowBuilds:
   esbuild: true
   prisma: true
 overrides:
-  effect: "3.20.0"
+  effect: "3.22.1"
   deepmerge-ts: "8.0.0"
   multer: "2.5.0"
